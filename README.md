@@ -82,6 +82,38 @@ The R Shiny application includes four primary sections:
 
 Historical player comparisons use standardized distances across selected features. Only historical records with observed values for every supplied similarity feature are eligible for comparison.
 
+
+
+## Dashboard Preview
+
+The following screenshots demonstrate the application using a hypothetical NBA draft prospect.
+
+### Draft Position Prediction
+
+XGBoost draft position prediction, illustrative pick range, feature importance, and historical player comparisons using combined college and combine statistics.
+
+![Draft Position Prediction](draft-prediction.png)
+
+### Prospect Input Interface
+
+Users can enter athletic measurements and advanced college basketball statistics to generate customized predictions.
+
+![Prospect Input Interface](Dashboard-Inputs.png)
+
+### Draft Tier Classification
+
+Random Forest classification estimates probabilities for lottery, remaining first-round, and second-round selections.
+
+![Draft Tier Classification](Draft-tier-probabilities.png)
+
+### NBA Career Projections
+
+K-Nearest Neighbors estimates career performance using historical player data and adjustable neighborhood sizes.
+
+![NBA Career Projections](Career-Projections.png)
+
+![Additional Career Projections](Career-Projections-2.png)
+
 ## Technologies Used
 
 - R
